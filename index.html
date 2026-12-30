@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101a22">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="description" content="Dein privates Haushaltsbuch für Einnahmen, Ausgaben und Sparziele.">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="stylesheet" href="./styles.css">
+<title>FinanzPilot</title>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar"><div class="brand"><div class="logo">FP</div><div><strong>FinanzPilot</strong><small>Dein Haushaltsbuch</small></div></div><nav id="desktopNav" aria-label="Hauptnavigation"></nav><div class="sidefoot"><span class="lock">▣</span> Lokal auf diesem Gerät<br><small>Keine Bankverbindung</small></div></aside>
+<div class="workspace">
+<header class="topbar"><div class="brand mobile-brand"><div class="logo">FP</div><div><strong>FinanzPilot</strong><small>Dein Haushaltsbuch</small></div></div><div class="desktop-title"><span>Persönliche Finanzen</span><strong>FinanzPilot</strong></div><button id="privacyToggle" class="icon-button" data-action="privacy" aria-label="Beträge verbergen" title="Beträge verbergen">◉</button></header>
+<main id="main"></main>
+</div>
+<nav id="mobileNav" class="mobile-nav" aria-label="Navigation"></nav>
+<button id="mobileAdd" data-action="newTransaction" class="mobile-add" aria-label="Neue Buchung">+</button>
+</div>
+<dialog id="modal"><form id="modalForm" novalidate><div class="modal-head"><h2 id="modalTitle"></h2><button class="icon-button" data-action="closeModal" type="button" aria-label="Schließen">×</button></div><div id="modalFields"></div><div id="formError" class="error" role="alert"></div><div class="modal-actions"><button type="button" class="button secondary" data-action="closeModal">Abbrechen</button><button type="submit" class="button primary" id="modalSubmit">Speichern</button></div></form></dialog>
+<input id="importFile" type="file" accept=".json,application/json" hidden>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="./app.js"></script>
+</body></html>
